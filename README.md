@@ -39,11 +39,6 @@ I'm an **AI/ML Engineer at Curate Data Analytics LLP** with **1.5+ years of expe
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117C75?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-# GitHub Stats :
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=navneet1251&hide_border=false&include_all_commits=false&count_private=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=navneet1251&show_icons=true&hide_border=false&count_private=true&include_all_commits=true)
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=navneet1251&hide_border=false)
 
 ### Thanks for Visiting my GitHub Profile!
 
